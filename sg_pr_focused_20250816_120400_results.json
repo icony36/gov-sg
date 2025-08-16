@@ -1,0 +1,29 @@
+{
+  "entry_urls": [
+    "https://www.mom.gov.sg",
+    "https://www.cpf.gov.sg",
+    "https://www.hdb.gov.sg",
+    "https://www.ica.gov.sg",
+    "https://www.iras.gov.sg"
+  ],
+  "focus": "Permanent Resident content (score >= 0.5, entry URLs bypass)",
+  "timestamp": "2025-08-16 12:04:00",
+  "settings": {
+    "max_pages": 100,
+    "delay": 1.0,
+    "max_threads": 3,
+    "min_pr_score": 0.5,
+    "entry_url_bypass": true
+  },
+  "stats": {
+    "total_crawled": 5,
+    "pr_relevant_pages": 0,
+    "entry_urls_included": 0,
+    "subdirectory_pr_pages": 0,
+    "failed": 0,
+    "by_domain": {}
+  },
+  "pr_urls": [],
+  "failed_urls": [],
+  "url_metadata": {}
+}

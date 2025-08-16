@@ -1,0 +1,31 @@
+Multi-URL Crawl Summary
+==================================================
+
+Crawl Date: 2025-08-16 11:16:18
+Entry URLs: 5
+Allowed Domains: www.mom.gov.sg, www.cpf.gov.sg, www.hdb.gov.sg, www.ica.gov.sg, www.iras.gov.sg
+
+Settings:
+- max_pages: 1000
+- delay: 1.0
+- max_threads: 5
+- respect_domain_boundaries: True
+
+Statistics:
+- Total URLs found: 2113
+- Successfully crawled: 840
+- Failed: 160
+- Total processed: 1000
+
+Results by Domain:
+- www.cpf.gov.sg: 552 pages
+- www.ica.gov.sg: 207 pages
+- www.mom.gov.sg: 81 pages
+
+Entry URLs:
+--------------------
+https://www.ica.gov.sg/
+https://www.mom.gov.sg/
+https://www.iras.gov.sg/
+https://www.cpf.gov.sg/
+https://www.hdb.gov.sg/

@@ -1,0 +1,668 @@
+{
+  "entry_urls": [
+    "https://www.mom.gov.sg",
+    "https://www.cpf.gov.sg",
+    "https://www.hdb.gov.sg",
+    "https://www.ica.gov.sg",
+    "https://www.iras.gov.sg"
+  ],
+  "focus": "Permanent Resident content",
+  "timestamp": "2025-08-16 11:24:18",
+  "settings": {
+    "max_pages": 100,
+    "delay": 0.1,
+    "max_threads": 3
+  },
+  "stats": {
+    "total_crawled": 82,
+    "pr_relevant_pages": 35,
+    "failed": 0,
+    "by_domain": {
+      "www.ica.gov.sg": 27,
+      "eservices.ica.gov.sg": 7,
+      "www.tech.gov.sg": 1
+    }
+  },
+  "pr_urls": [
+    "https://eservices.ica.gov.sg/solar/xhtml/StaticPages/Faq.xhtml",
+    "https://www.ica.gov.sg",
+    "https://www.ica.gov.sg/",
+    "https://www.ica.gov.sg/documents/ic/update_particulars",
+    "https://www.ica.gov.sg/enter-depart/extend_short_stay",
+    "https://www.ica.gov.sg/enter-transit-depart/at-our-checkpoints/use-of-qr-code-for-immigration-clearance-at-woodlands-and-tuas-checkpoints",
+    "https://www.ica.gov.sg/eservicesandforms",
+    "https://www.ica.gov.sg/eservicesandforms/all-forms",
+    "https://www.ica.gov.sg/eservicesandforms/solar",
+    "https://www.ica.gov.sg/esvclandingpage/eabtc",
+    "https://www.ica.gov.sg/esvclandingpage/ecoa",
+    "https://www.ica.gov.sg/esvclandingpage/epr",
+    "https://www.ica.gov.sg/esvclandingpage/extend",
+    "https://www.ica.gov.sg/esvclandingpage/solarplus",
+    "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/car-travellers-can-use-qr-code-for-faster-and-more-convenient-immigration-clearance-at-singapore-s-land-checkpoints-from-19-march-2024",
+    "https://www.ica.gov.sg/public-education/anti-harbouring",
+    "https://www.ica.gov.sg/public-education/apply-long-term-immigration-facilities-through-commercial-entities",
+    "https://www.ica.gov.sg/redirect-links/car-travellers-can-use-qr-code-for-faster-and-more-convenient-immigration-clearance-at-singapore-s-land-checkpoints-from-19-march-2024",
+    "https://www.ica.gov.sg/report-vulnerability",
+    "https://www.ica.gov.sg/reside",
+    "https://www.ica.gov.sg/reside/LTVP/apply",
+    "https://www.ica.gov.sg/reside/LTVP/apply/child-(aged-under-21)-of-a-singapore-citizen-(sc)-or-singapore-permanent-resident-(pr)",
+    "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore",
+    "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore/list_ihl",
+    "https://www.ica.gov.sg/reside/LTVP/apply/parent-of-a-singapore-citizen-(sc)-or-singapore-permanent-resident-(pr)",
+    "https://www.ica.gov.sg/reside/LTVP/apply/parent-or-grandparent-of-a-child-or-grandchild-studying-in-singapore-on-a-students-pass",
+    "https://www.ica.gov.sg/reside/LTVP/apply/spouse-of-a-singapore-citizen-(sc)",
+    "https://www.ica.gov.sg/reside/LTVP/apply/spouse-of-a-singapore-permanent-resident-(pr)",
+    "https://www.ica.gov.sg/reside/LTVP/apply/visitor-seeking-permission-to-give-birth-in-singapore",
+    "https://www.ica.gov.sg/reside/LTVP/cof-and-issue",
+    "https://www.ica.gov.sg/reside/LTVP/cof-and-issue-new",
+    "https://www.ica.gov.sg/reside/PR/apply",
+    "https://www.ica.gov.sg/reside/PR/apply-REP",
+    "https://www.ica.gov.sg/reside/citizenship/apply",
+    "https://www.ica.gov.sg/reside/pre-marriage-long-term-visit-pass-assessment"
+  ],
+  "failed_urls": [],
+  "url_metadata": {
+    "https://www.ica.gov.sg": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/",
+      "status_code": 200,
+      "title": "Immigration & Checkpoints Authority (ICA)",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.374,
+      "pr_snippets": [
+        "See More\n\n\n\n\n\n\n\n\nPermanent Resident\n\n\nApply\n\nPermanent Residence\n\n\n\nApply/Renew\n\nRe-entry permit\n\n\n\nTransfer/Update Travel Document\n\nRe-Entry Permit\n\n\n\nSubmit\n\nSG Arrival Card",
+        "See More\n\n\n\n\n\n\n\n\nPass Holder\n\n\nApply/Renew\n\nLong-Term Visit Pass\n\n\n\nApply/Renew\n\nStudent's Pass\n\n\n\nApply\n\nPermanent Residence\n\n\n\nUpdate\n\nParticulars/Address\n\n\n\nSubmit\n\nSG Arrival Card",
+        "See More\n\n\n\n\n\n\n\n\nVisitor\n\n\nCheck\n\nEntry Visa Requirement\n\n\n\nSubmit\n\nSG Arrival Card\n\n\n\nSearch\n\ne-Pass Record\n\n\n\nApply to\n\nExtend Stay\n\n\n\nApply\n\nLong-Term Visit Pass/ Pre-Marriage LTVP Assessment",
+        "See More\n\n\n\n\n\n\n\n\n\n\nPass Holder > Particulars/Address\n\n\n\n\nGo Back\n\n\n\n\n\n\n\nLong-Term Visit Pass\n\n\n\n\n\n\n\n\nStudent's Pass\n\n\n\n\n\n\n\n\n\nVisitor > Long-Term Visit Pass/ Pre-Marriage LTVP Assessment\n\n\n\n\nGo Back\n\n\n",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 53237,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:12"
+    },
+    "https://www.ica.gov.sg/reside/citizenship/apply": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/citizenship/apply",
+      "status_code": 200,
+      "title": "ICA | Becoming a Singapore Citizen",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.374,
+      "pr_snippets": [
+        "ICA | Becoming a Singapore Citizen\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work in Singapo"
+      ],
+      "content_length": 43406,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/eservicesandforms": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/eservicesandforms",
+      "status_code": 200,
+      "title": "ICA | e-Services and Forms",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.324,
+      "pr_snippets": [
+        "ICA | e-Services and Forms\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work in Singapore\n\n\n\n\n\n",
+        "Long-Term Visit Pass, Student's Pass) (Time needed: 5-10mins)\n\n\nDigital Birth Certificate (Time needed: 5-10mins)\n\n\nDigital Birth Extract (Time needed: 5-10mins)\n\n\nDigital Death Certificate (Time need",
+        "Long-Term Visit Pass, Student's Pass) (Time needed: 5-10mins)\n\n\nDigital Birth Certificate (Time needed: 5-10mins)\n\n\nDigital Birth Extract (Time needed: 5-10mins)\n\n\nDigital Death Certificate (Time need",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 45010,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/enter-depart/extend_short_stay": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/enter-depart/extend_short_stay",
+      "status_code": 200,
+      "title": "ICA | Seeking Extension of Visit Pass",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [
+        "ICA considers every application holistically based on a range of factors, such as the circumstances surrounding your need for an extended stay and whether you have immediate family members who are Sin",
+        "Local Sponsor Requirement\nYou will require a local sponsor to support your application for extension of stay if:\n\nYou have immediate family members here who are Singapore citizens or Singapore Permane",
+        "Afghanistan\n                \nKosovo\n                \n\n                    Somalia\n                    \n\n\nAlgeria\n                \nLebanon\n                \n\n                    South Sudan\n            "
+      ],
+      "content_length": 40316,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/reside/PR/apply": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/PR/apply",
+      "status_code": 200,
+      "title": "ICA | Becoming a Permanent Resident",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.861,
+      "pr_snippets": [
+        "ICA | Becoming a Permanent Resident\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work in Singap",
+        "Foreign investor in SingaporePlease visit the EDB website for more information on the Global Investor Programme, the assessment criteria and\n                        application process",
+        "A PR refers to a foreigner who has been granted permanent residence status which allows him/her to reside in Singapore on a permanent basis",
+        "ICA does not support or endorse services by self-proclaimed professional immigration consultancy service providers for Permanent Residence application",
+        "National Service Obligation\n    \n    \n\n\n\nNational Service LiabilityUnder the Enlistment Act 1970, all male Singapore citizens and permanent residents, unless exempted, are required to serve National S"
+      ],
+      "content_length": 40803,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/reside/PR/apply-REP": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/PR/apply-REP",
+      "status_code": 200,
+      "title": "ICA | Apply for/Renew Re-Entry Permit",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.743,
+      "pr_snippets": [
+        "ICA | Apply for/Renew Re-Entry Permit\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work in Sing",
+        "A valid REP is necessary whenever a permanent resident (PR) travels out of Singapore",
+        "The REP allows you to retain your permanent residence status while away from Singapore",
+        "If you leave Singapore or remain overseas without a valid REP, you will lose your permanent residence status",
+        "If you change a new passport of the same nationality, you will need to update your new passport details in your REP promptly using the transfer of REP function"
+      ],
+      "content_length": 34159,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/reside": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside",
+      "status_code": 200,
+      "title": "ICA | Reside, Study and Work in Singapore",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.306,
+      "pr_snippets": [
+        "ICA | Reside, Study and Work in Singapore\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work in ",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 30604,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/enter-transit-depart/at-our-checkpoints/use-of-qr-code-for-immigration-clearance-at-woodlands-and-tuas-checkpoints": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/enter-transit-depart/at-our-checkpoints/use-of-qr-code-for-immigration-clearance-at-woodlands-and-tuas-checkpoints",
+      "status_code": 200,
+      "title": "ICA | Use of QR Code for Immigration Clearance at Woodlands and Tuas Checkpoints",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [
+        "*All travellers include Singapore citizens, Permanent Residents, Long-Term Pass i",
+        "Passport or Singpass (for Singapore Citizens, Permanent Residents and Long-Term Pass Holders)",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 33870,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/public-education/anti-harbouring": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/public-education/anti-harbouring",
+      "status_code": 200,
+      "title": "ICA | Anti-Harbouring",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "- For Immigration passes (Student’s pass | Long Term Visit pass): go",
+        ";👁 If you have information on suspected immigration offenders, report it to ICA via our online form: go",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 24760,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/",
+      "status_code": 200,
+      "title": "Immigration & Checkpoints Authority (ICA)",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.374,
+      "pr_snippets": [
+        "See More\n\n\n\n\n\n\n\n\nPermanent Resident\n\n\nApply\n\nPermanent Residence\n\n\n\nApply/Renew\n\nRe-entry permit\n\n\n\nTransfer/Update Travel Document\n\nRe-Entry Permit\n\n\n\nSubmit\n\nSG Arrival Card",
+        "See More\n\n\n\n\n\n\n\n\nPass Holder\n\n\nApply/Renew\n\nLong-Term Visit Pass\n\n\n\nApply/Renew\n\nStudent's Pass\n\n\n\nApply\n\nPermanent Residence\n\n\n\nUpdate\n\nParticulars/Address\n\n\n\nSubmit\n\nSG Arrival Card",
+        "See More\n\n\n\n\n\n\n\n\nVisitor\n\n\nCheck\n\nEntry Visa Requirement\n\n\n\nSubmit\n\nSG Arrival Card\n\n\n\nSearch\n\ne-Pass Record\n\n\n\nApply to\n\nExtend Stay\n\n\n\nApply\n\nLong-Term Visit Pass/ Pre-Marriage LTVP Assessment",
+        "See More\n\n\n\n\n\n\n\n\n\n\nPass Holder > Particulars/Address\n\n\n\n\nGo Back\n\n\n\n\n\n\n\nLong-Term Visit Pass\n\n\n\n\n\n\n\n\nStudent's Pass\n\n\n\n\n\n\n\n\n\nVisitor > Long-Term Visit Pass/ Pre-Marriage LTVP Assessment\n\n\n\n\nGo Back\n\n\n",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 53237,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/reside/pre-marriage-long-term-visit-pass-assessment": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/pre-marriage-long-term-visit-pass-assessment",
+      "status_code": 200,
+      "title": "ICA | Pre-Marriage Long-Term Visit Pass Assessment (PMLA)",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "ICA | Pre-Marriage Long-Term Visit Pass Assessment (PMLA)\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, St",
+        "It helps you and your partner:Check your chances of getting an LTVP (as marriage does not guarantee LTVP approval)Speed up the LTVP application process: 6 weeks instead of 6 monthsFind out more about ",
+        "ICA uses this information to tell you your chances of getting an LTVP",
+        "The PMLA result may not be accurate if you use different information when applying for the LTVP",
+        "While a positive PMLA means the spouse-to-be is likely to be eligible for an LTVP after marriage, it is not the actual approval of an LTVP"
+      ],
+      "content_length": 36992,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/public-education/apply-long-term-immigration-facilities-through-commercial-entities": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/public-education/apply-long-term-immigration-facilities-through-commercial-entities",
+      "status_code": 200,
+      "title": "ICA | Application for Long-Term Immigration Facilities Through Commercial Entities or Consultants",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [
+        "ICA | Application for Long-Term Immigration Facilities Through Commercial Entities or Consultants\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, T",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 24224,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply",
+      "status_code": 200,
+      "title": "ICA | Becoming a Long-Term Visit Pass Holder",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.443,
+      "pr_snippets": [
+        "ICA | Becoming a Long-Term Visit Pass Holder\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work ",
+        "A Singapore Citizen and his/her foreign spouse-to-be who complete the PMLA before marriage get a shorter processing time of six weeks for their LTVP application, instead of the usual LTVP processing t",
+        "Spouse of a Singapore Permanent Resident (PR)\nYour spouse will need to log in to ICA e-Service using his/her Singpass to sponsor your application",
+        "Parent of a Singapore citizen or Singapore Permanent Resident (PR)Note: Parent(s)-in-law are not eligible",
+        "View the list of the institutes\nParent or Grandparent of a child studying in Singapore on a Student’s Pass\nOnly one applicant (either the parent or grandparent of the child) may apply"
+      ],
+      "content_length": 38945,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:13"
+    },
+    "https://www.ica.gov.sg/report-vulnerability": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.tech.gov.sg/report-vulnerability",
+      "status_code": 200,
+      "title": "Report vulnerability | Government Technology Agency (GovTech)",
+      "description": "Discover how to report suspected cybersecurity issues in government systems responsibly through GovTech’s Vulnerability Disclosure Programme (VDP).",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "Report vulnerability | Government Technology Agency (GovTech)Skip to main contentClick to expand masthead to find out how to identify an official government websiteA Singapore Government Agency Websit",
+        "About usProduct and servicesCareersMediaTechNewsOur communitiesHomeReport vulnerabilityReport vulnerabilityReport cybersecurity issues responsibly through GovTech’s Vulnerability Disclosure Programme ",
+        "Report VulnerabilityLast updated 5 June 2025Vulnerability Disclosure ProgrammeGovTech has established the Vulnerability Disclosure Programme (VDP) to encourage the responsible reporting of suspected v",
+        "Please note that the VDP does not authorise or permit the taking of any action which may contravene applicable laws and regulations (e"
+      ],
+      "content_length": 431645,
+      "domain": "www.tech.gov.sg",
+      "timestamp": "2025-08-16 11:24:14"
+    },
+    "https://www.ica.gov.sg/documents/ic/update_particulars": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/documents/ic/update_particulars",
+      "status_code": 200,
+      "title": "ICA | Replace Identity Card (Change of Particulars/Damaged)",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [
+        "ICA | Replace Identity Card (Change of Particulars/Damaged)\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, ",
+        "Those whose identity cards are damaged or defaced are required to apply for a replacement within 14 days from the date of damage/defacement",
+        ")For Singapore permanent residents, you will need to provide the following documents in digital images: The page(s) of your current passport which contains your personal particulars (bearing new name ",
+        ")^Singapore permanent residents with a change of name must first update the name on their current passport and provide a copy of the passport bearing their new name as a supporting document to change "
+      ],
+      "content_length": 33386,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:14"
+    },
+    "https://www.ica.gov.sg/esvclandingpage/ecoa": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://eservices.ica.gov.sg/esvclandingpage/ecoa",
+      "status_code": 200,
+      "title": "ICA - Change of Residential Address",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [
+        "Change of Residential Address\n\n\n\n\n\nThis service allows Singapore residents (Singapore Citizens, Permanent Residents and ICA-issued pass holders) to report a change of residential address to ICA online",
+        "Children who are Singapore Citizens or Singapore Permanent Residents, and have not been issued with ICs, do not need to update their address",
+        "For more information on reporting a change of address, please read \n\t\t\t\t\t\t\t\t\tChange of Residential Address for Identity Card"
+      ],
+      "content_length": 7640,
+      "domain": "eservices.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:14"
+    },
+    "https://www.ica.gov.sg/esvclandingpage/solarplus": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://eservices.ica.gov.sg/esvclandingpage/solarplus",
+      "status_code": 200,
+      "title": "ICA - Student's Pass OnLine Application and Registration+",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.119,
+      "pr_snippets": [
+        "This facility also allows Singapore Citizens or Permanent Residents to sponsor a foreigner to study in Singapore"
+      ],
+      "content_length": 10060,
+      "domain": "eservices.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:15"
+    },
+    "https://www.ica.gov.sg/eservicesandforms/solar": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://eservices.ica.gov.sg/solar/index.xhtml",
+      "status_code": 200,
+      "title": "Immigration & Checkpoints Authority - SOLAR",
+      "description": "Allows registered foreign students to apply for a Student's Pass to study in the Institutes of Higher Learning (IHLs) in Singapore",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "List of Institutes of Higher Learning (IHLs) in\n                            Singapore\n                          \n\n                            ×\n                          \n\n\n\n\n\nDigipen Institute of Tec"
+      ],
+      "content_length": 39738,
+      "domain": "eservices.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:15"
+    },
+    "https://www.ica.gov.sg/esvclandingpage/extend": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://eservices.ica.gov.sg/esvclandingpage/extend",
+      "status_code": 200,
+      "title": "ICA - E-Service For Extension of Short Term Visit Pass",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.119,
+      "pr_snippets": [
+        "Please have the following information ready when submitting the application: \n\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\tApplicant’s travel information, including passport details and\n\t\t\t\t\t\t\t\t\t\t\t\t\tDisembarkation/Embar"
+      ],
+      "content_length": 7844,
+      "domain": "eservices.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:16"
+    },
+    "https://www.ica.gov.sg/esvclandingpage/eabtc": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://eservices.ica.gov.sg/esvclandingpage/eabtc",
+      "status_code": 200,
+      "title": "ICA - APEC Business Travel Card",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.119,
+      "pr_snippets": [
+        "Apply for ABTC (Public\n\t\t\t\t\t\t\t\t\t\t\t\tOfficer)\n\n\n\n\nApply for ABTC (Non-Public\n\t\t\t\t\t\t\t\t\t\t\t\tOfficer)\n\n\n\n\n\n\n\nImportant Notes\n\n\n\nApplicant must log in with their own Singpass for the submission of the applic"
+      ],
+      "content_length": 7910,
+      "domain": "eservices.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:16"
+    },
+    "https://www.ica.gov.sg/eservicesandforms/all-forms": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/eservicesandforms/all-forms",
+      "status_code": 200,
+      "title": "ICA | View All Downloadable Forms",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [
+        "Passport\n\n\n\n\nApplication for Singapore biometric passport (by post/deposit box)[Form IMM(E)11] (130KB)\n\n\nDownload\n\n\n\n\nApplication for Singapore biometric passport submitted overseas[Form IMM (E) 11 (O",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 42597,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:16"
+    },
+    "https://www.ica.gov.sg/esvclandingpage/epr": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://eservices.ica.gov.sg/esvclandingpage/epr",
+      "status_code": 200,
+      "title": "ICA - Electronic Permanent Residence",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.119,
+      "pr_snippets": [
+        "ICA - Electronic Permanent Residence\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAttention:\n\nPayNow will be undergoing scheduled maintenance and will not be available from 17 Aug 2025 (Sun), 0200hrs to 0800hrs (Singapore time)",
+        "Apply\n\t\t\t\t\t\t\t\t\t\t\tfor Permanent Residence (PR)\n\n\n\n\n\nThis facility allows you to apply for a Singapore\n\t\t\t\t\t\t\t\t\tPermanent Residence\n\n\n\nI want to",
+        "Apply/Retrieve Draft for Permanent Residence\n\t\t\t\t\t\t\t\t\t\t\n\n\n\nEnquire\n\t\t\t\t\t\t\t\t\t\t\tApplication Status\n\t\t\t\t\t\t\t\t\t\t\n\n\n\n\n\t\t\t\t\t\t\t\t\t\t\tApply/Retrieve Draft for Permanent Residence \n\t\t\t\t\t\t\t\t\t\t\t(Foreign Student stu"
+      ],
+      "content_length": 6974,
+      "domain": "eservices.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:16"
+    },
+    "https://www.ica.gov.sg/redirect-links/car-travellers-can-use-qr-code-for-faster-and-more-convenient-immigration-clearance-at-singapore-s-land-checkpoints-from-19-march-2024": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/car-travellers-can-use-qr-code-for-faster-and-more-convenient-immigration-clearance-at-singapore-s-land-checkpoints-from-19-march-2024",
+      "status_code": 200,
+      "title": "ICA | Car Travellers can use QR Code for Faster and More Convenient Immigration Clearance at Singapore’s Land Checkpoints From 19 March 2024",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [],
+      "content_length": 29501,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:16"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/spouse-of-a-singapore-citizen-(sc)": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/spouse-of-a-singapore-citizen-(sc)",
+      "status_code": 200,
+      "title": "ICA | Spouse of a Singapore Citizen",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.256,
+      "pr_snippets": [
+        "ICA | Spouse of a Singapore Citizen\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work in Singap",
+        "This free online assessment helps you:Check your chances of getting a Long-Term Visit Pass (LTVP) (as marriage does not guarantee LTVP approval)Speed up the LTVP application process: 6 weeks instead o",
+        "ICA uses this information to tell you your chances of getting an LTVP",
+        "If you are assessed to be eligible for an LTVP, you will be issued a Letter of LTVP\n    Eligibility (LLE) that is valid for one year, which can then be used in your LTVP application, after your marria",
+        "Apply Online\n    Procedure\n    \n    \n\n\n\nAfter marriage, you may apply for the LTVP"
+      ],
+      "content_length": 32942,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore",
+      "status_code": 200,
+      "title": "ICA | Graduate from an Institute of Higher Learning seeking Employment in Singapore",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "Fees\n    \n    \n\n\n\n\n\n\nAt Submission\nAt Completion of Formalities\n\n\nS$45 for each application\nS$60 for issuance of LTVP S$30 for a Multiple Journey Visa(if applicable)\n\n\n\nAll fees are non-refundable",
+        "You will be informed of the outcome of the LTVP application via email",
+        "You may also check the LTVP application status online at the e-Service",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 31876,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/spouse-of-a-singapore-permanent-resident-(pr)": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/spouse-of-a-singapore-permanent-resident-(pr)",
+      "status_code": 200,
+      "title": "ICA | Spouse of a Singapore Permanent Resident (PR)",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.374,
+      "pr_snippets": [
+        "ICA | Spouse of a Singapore Permanent Resident (PR)\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study an",
+        "If you are unable to complete or submit your Long-Term Visit Pass (LTVP) or LTVP renewal application due to unique circumstances, you may contact us via the enquiry form for further assistance",
+        "Fees\n    \n    \n\n\n\n\n\n\nAt Submission\nAt Completion of Formalities\n\n\nS$45 for each application\nS$60 for issuance of LTVP S$30 for a Multiple Journey Visa(if applicable)\n\n\n\n\nNote: Applicants who are eligi",
+        "Long-Term Visit Pass and Permanent Residence) within a single application will pay an application fee of S$130",
+        "You will be informed of the outcome of the LTVP application via email"
+      ],
+      "content_length": 32259,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/cof-and-issue-new": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/cof-and-issue-new",
+      "status_code": 200,
+      "title": "ICA | Completion of Formalities and Issuance of LTVP",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "ICA | Completion of Formalities and Issuance of LTVP\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study a",
+        "Upon in-principle approval of the LTVP application, you will be informed of the tasks required to complete the formalities",
+        "Do note that the in-principle approval of the LTVP application is not an immigration pass and does not confer any valid stay to the applicant",
+        "The payment may include:S$60 for applicant's LTVP;S$30 for a Multiple Journey Visa (if applicable)4",
+        "Upon successful payment, the applicant will be informed if he/she is required to visit ICA Services Centre physically for the LTVP completion of formalities"
+      ],
+      "content_length": 30701,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/visitor-seeking-permission-to-give-birth-in-singapore": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/visitor-seeking-permission-to-give-birth-in-singapore",
+      "status_code": 200,
+      "title": "ICA | Visitor Seeking Permission to Give Birth in Singapore",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "Fees\n    \n    \n\n\n\nAt SubmissionAt Completion of FormalitiesS$45 for each applicationS$60 for issuance of LTVP S$30 for a Multiple Journey Visa(if applicable)All fees are non-refundable",
+        "You will be informed of the outcome of the LTVP application via email",
+        "You may also check the LTVP application status online at MyICA or the e-Service",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 32264,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/child-(aged-under-21)-of-a-singapore-citizen-(sc)-or-singapore-permanent-resident-(pr)": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/child-(aged-under-21)-of-a-singapore-citizen-(sc)-or-singapore-permanent-resident-(pr)",
+      "status_code": 200,
+      "title": "ICA | Child (under the age of 21) of a Singapore Citizen or Singapore Permanent Resident",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.374,
+      "pr_snippets": [
+        "ICA | Child (under the age of 21) of a Singapore Citizen or Singapore Permanent Resident\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting",
+        "Fees\n    \n    \n\n\n\n\n\n\nAt Submission\nAt Completion of Formalities\n\n\nS$45 for each application\nS$60 for issuance of LTVP S$30 for a Multiple Journey Visa(if applicable)\n\n\n\nNote: Applicants who are eligib",
+        "Long-Term Visit Pass and Permanent Residence) within a single application will pay an application fee of S$130",
+        "You will be informed of the outcome of the LTVP application via email",
+        "You may also check the LTVP application status online at MyICA or the e-Service"
+      ],
+      "content_length": 32154,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/cof-and-issue": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/cof-and-issue",
+      "status_code": 200,
+      "title": "ICA | Completion of Formalities and Issuance of Long-Term Visit Pass",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "ICA | Completion of Formalities and Issuance of Long-Term Visit Pass\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n",
+        "Upon in-principle approval of the Long-Term Visit Pass (LTVP) application, you can enquire the application status and download the Terms and Conditions for issuance of LTVP and medical report form (fo",
+        "The payment may include:S$60 for applicant's LTVP;S$30 for a Multiple Journey Visa (if applicable)3",
+        "Once the payment has been made, the applicant will be informed if he/she is required to visit ICA Services Centre physically for the issuance of LTVP",
+        "If the applicant fails to complete his/her formalities for the issuance\n    of LTVP within three months, the approved application will be withdrawn"
+      ],
+      "content_length": 33446,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/parent-of-a-singapore-citizen-(sc)-or-singapore-permanent-resident-(pr)": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/parent-of-a-singapore-citizen-(sc)-or-singapore-permanent-resident-(pr)",
+      "status_code": 200,
+      "title": "ICA | Parent of a Singapore Citizen or Singapore Permanent Resident (PR)",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.374,
+      "pr_snippets": [
+        "ICA | Parent of a Singapore Citizen or Singapore Permanent Resident (PR)\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n",
+        "Parent of a Singapore citizen or Singapore Permanent Resident (PR)Parent of a minor (under the age of 21) Singapore citizen or Singapore Permanent Resident (PR)\n\n\n\n\n\n\nApply Online\n    Procedure\n    \n ",
+        "Fees\n    \n    \n\n\n\n\n\n\nAt Submission\nAt Completion of Formalities\n\n\nS$45 for each application\nS$60 for issuance of LTVP S$30 for a Multiple Journey Visa(if applicable)\n\n\n\n\nNote: Applicants who are eligi",
+        "Long-Term Visit Pass and Permanent Residence) within a single application will pay an application fee of S$130",
+        "You will be informed of the outcome of the LTVP application via email"
+      ],
+      "content_length": 32707,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore/list_ihl": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore/list_ihl",
+      "status_code": 200,
+      "title": "ICA | List of Institutes",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "ICA | List of Institutes\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Transiting and Departing\n\n\n\n\n\n\nReside, Study and Work in Singapore\n\n\n\n\n\n\ne",
+        "sg\n\n\n\n\nICA facebook\n\n\n\n\n\nICA twitter\n\n\n\n\n\nICA Instagram\n\n\n\n\n\nICA youtube\n\n\n\n\n\nICA tiktok\n\n\n\n\n\n\n\n\n\nReport Vulnerability\nPrivacy Statement\nTerms of Use\nSitemap\n\n\n\n© 2025, Government of Singapore"
+      ],
+      "content_length": 25417,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://www.ica.gov.sg/reside/LTVP/apply/parent-or-grandparent-of-a-child-or-grandchild-studying-in-singapore-on-a-students-pass": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/reside/LTVP/apply/parent-or-grandparent-of-a-child-or-grandchild-studying-in-singapore-on-a-students-pass",
+      "status_code": 200,
+      "title": "ICA | Parent or Grandparent of a Child or Grandchild Studying in Singapore on a Student's Pass",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.206,
+      "pr_snippets": [
+        "ICA | Parent or Grandparent of a Child or Grandchild Studying in Singapore on a Student's Pass\r\n                      \n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIdentity Cards, Passport and other Documents\n\n\n\n\n\n\nEntering, Tran",
+        "Travel documentBirth certificate of the studentBirth certificate/household register of the student’s parentsMarriage certificate of the student’s parentsDivorce certificates, separation deed of the st",
+        "Fees\n    \n    \n\n\n\n\n\n\nAt Submission\nAt Completion of Formalities\n\n\nS$45 for each application\nS$60 for issuance of LTVP S$30 for a Multiple Journey Visa(if applicable)\n\n\n\nAll fees are non-refundable",
+        "You will be informed of the outcome of the LTVP application via email",
+        "You may also check the LTVP application status online at MyICA or the e-Service"
+      ],
+      "content_length": 32429,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:17"
+    },
+    "https://eservices.ica.gov.sg/solar/xhtml/StaticPages/Faq.xhtml": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://eservices.ica.gov.sg/solar/xhtml/StaticPages/Faq.xhtml",
+      "status_code": 200,
+      "title": "Immigration & Checkpoints Authority - SOLAR",
+      "description": "",
+      "pr_relevance_score": 0.137,
+      "pr_snippets": [
+        "They are:\n                      \n\n\nNational University of Singapore\n\n\nNanyang Technological University\n\n\nSingapore Management University\n\n\nSingapore Institute of Technology\n\n\nSingapore University of S"
+      ],
+      "content_length": 34656,
+      "domain": "eservices.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:18"
+    },
+    "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/car-travellers-can-use-qr-code-for-faster-and-more-convenient-immigration-clearance-at-singapore-s-land-checkpoints-from-19-march-2024": {
+      "status": "success",
+      "pr_relevant": true,
+      "final_url": "https://www.ica.gov.sg/news-and-publications/newsroom/media-release/car-travellers-can-use-qr-code-for-faster-and-more-convenient-immigration-clearance-at-singapore-s-land-checkpoints-from-19-march-2024",
+      "status_code": 200,
+      "title": "ICA | Car Travellers can use QR Code for Faster and More Convenient Immigration Clearance at Singapore’s Land Checkpoints From 19 March 2024",
+      "description": "ICA is responsible for the security of Singapore's borders against the entry of undesirable persons, cargo and conveyances through our land, air and sea checkpoints.",
+      "pr_relevance_score": 0.187,
+      "pr_snippets": [],
+      "content_length": 29501,
+      "domain": "www.ica.gov.sg",
+      "timestamp": "2025-08-16 11:24:18"
+    }
+  }
+}
